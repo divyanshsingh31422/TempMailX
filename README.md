@@ -34,6 +34,25 @@ TempMailX/
 │── Logs/
 │── Program.cs
 
+Browser
+   |
+   v
+ASP.NET Core MVC
+(Controllers)
+   |
+   v
+Services (EmailGenerator, ExpiryService)
+   |
+   v
+DAL (TempEmailDAL)
+   |
+   v
+SQL Server (LocalDB)
+   |
+   v
+Serilog Logs (File)
+
+
 
 ---
 
